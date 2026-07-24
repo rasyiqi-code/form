@@ -1,0 +1,570 @@
+/* ==========================================================================
+   Smart Forms - Modern & Compact Admin Builder Stylesheet
+   ========================================================================== */
+
+.smart-forms-admin-wrap {
+    margin-top: 16px;
+    margin-right: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    color: #1e293b;
+    max-width: 100% !important;
+}
+
+/* Base Card Styling - OVERRIDE WP ADMIN DEFAULT .card max-width */
+.smart-forms-admin-wrap .card,
+.builder-card {
+    max-width: none !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.03), 0 1px 2px -1px rgba(15, 23, 42, 0.03);
+    transition: all 0.2s ease;
+}
+
+.builder-layout {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    margin-top: 16px;
+    width: 100%;
+}
+
+.builder-main {
+    flex: 1 1 auto;
+    min-width: 0;
+    width: calc(100% - 360px);
+}
+
+/* Sticky & Compact Sidebar */
+.builder-sidebar {
+    width: 340px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 40px;
+    max-height: calc(100vh - 60px);
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.builder-sidebar::-webkit-scrollbar {
+    width: 4px;
+}
+.builder-sidebar::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+/* Sidebar Accordion Styling */
+.sidebar-accordion-item {
+    padding: 0;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.sidebar-accordion-header {
+    padding: 12px 14px;
+    background: #f8fafc;
+    font-size: 13px;
+    font-weight: 600;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    user-select: none;
+    border-bottom: 1px solid transparent;
+    transition: background 0.15s ease;
+}
+
+.sidebar-accordion-header:hover {
+    background: #f1f5f9;
+}
+
+.sidebar-accordion-item.open .sidebar-accordion-header {
+    border-bottom-color: #e2e8f0;
+    background: #ffffff;
+}
+
+.sidebar-accordion-content {
+    padding: 14px;
+    display: none;
+}
+
+.sidebar-accordion-item.open .sidebar-accordion-content {
+    display: block;
+}
+
+.sidebar-accordion-icon {
+    font-size: 11px;
+    color: #64748b;
+    transition: transform 0.2s ease;
+}
+
+.sidebar-accordion-item.open .sidebar-accordion-icon {
+    transform: rotate(180deg);
+}
+
+/* Sticky Save Bar */
+.sidebar-save-card {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: #ffffff;
+    padding: 14px;
+    border: none;
+}
+
+.sidebar-save-card h3 {
+    color: #ffffff !important;
+    margin: 0 0 10px 0 !important;
+    font-size: 14px;
+}
+
+/* Typography & Form Controls */
+.builder-card h2 {
+    margin-top: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group:last-child {
+    margin-bottom: 0;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #475569;
+}
+
+.form-group input[type="text"],
+.form-group input[type="url"],
+.form-group input[type="number"],
+.form-group input[type="datetime-local"],
+.form-group select,
+.form-group textarea {
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 6px !important;
+    padding: 6px 10px !important;
+    font-size: 13px !important;
+    box-shadow: none !important;
+    transition: border-color 0.15s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #4f46e5 !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1) !important;
+}
+
+.description {
+    font-size: 11px !important;
+    color: #64748b !important;
+    margin-top: 4px !important;
+    line-height: 1.4 !important;
+}
+
+/* Compact Canvas & Field Items */
+.fields-container {
+    min-height: 100px;
+    border: 2px dashed #cbd5e1;
+    border-radius: 10px;
+    padding: 10px;
+    background: #f8fafc;
+    margin-bottom: 16px;
+}
+
+.field-item {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+    overflow: hidden;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.field-item:hover {
+    border-color: #94a3b8;
+}
+
+.field-item-header {
+    background: #f8fafc;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: grab;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e2e8f0;
+    color: #1e293b;
+}
+
+.field-item-header:active {
+    cursor: grabbing;
+}
+
+.field-type-badge {
+    background: #e0e7ff;
+    color: #3730a3;
+    padding: 2px 7px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-right: 6px;
+}
+
+.field-item-body {
+    padding: 12px;
+    background: #ffffff;
+}
+
+.field-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+/* Single Unified Canvas Add Bar */
+.sf-canvas-add-bar {
+    margin-top: 14px;
+    padding: 14px;
+    background: #ffffff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+}
+
+.sf-canvas-add-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #334155;
+    margin-bottom: 10px;
+}
+
+.sf-canvas-buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.sf-canvas-buttons-grid .btn-add-field {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 6px !important;
+    padding: 8px 10px !important;
+    height: auto !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    color: #1e293b !important;
+    background: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 6px !important;
+    transition: all 0.15s ease !important;
+    cursor: pointer !important;
+}
+
+.sf-canvas-buttons-grid .btn-add-field:hover {
+    background: #4f46e5 !important;
+    color: #ffffff !important;
+    border-color: #4f46e5 !important;
+    transform: translateY(-1px);
+}
+
+/* Toggle Switch Component */
+.sf-switch {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+    color: #334155;
+    user-select: none;
+}
+
+.sf-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.sf-slider {
+    position: relative;
+    width: 32px;
+    height: 18px;
+    background-color: #cbd5e1;
+    border-radius: 18px;
+    transition: .2s;
+    display: inline-block;
+}
+
+.sf-slider:before {
+    position: absolute;
+    content: "";
+    height: 14px;
+    width: 14px;
+    left: 2px;
+    bottom: 2px;
+    background-color: white;
+    border-radius: 50%;
+    transition: .2s;
+}
+
+.sf-switch input:checked + .sf-slider {
+    background-color: #4f46e5;
+}
+
+.sf-switch input:checked + .sf-slider:before {
+    transform: translateX(14px);
+}
+
+/* Conditional Logic Card */
+.cond-logic-wrapper {
+    margin-top: 10px;
+    border-top: 1px dashed #e2e8f0;
+    padding-top: 8px;
+}
+
+.cond-logic-settings {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 10px;
+    margin-top: 8px;
+}
+
+/* Tables & Tags */
+.sf-shortcode-copy {
+    background: #f1f5f9;
+    padding: 3px 7px;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 1px solid #cbd5e1;
+    font-size: 12px;
+}
+
+.sf-shortcode-copy:hover {
+    background: #e0e7ff;
+    border-color: #818cf8;
+}
+
+.status-tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.status-active, .status-synced {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-disabled, .status-failed {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.status-pending {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+/* Inline Field Adder Bar */
+.inline-add-field-bar {
+    margin-top: 10px;
+    margin-bottom: 4px;
+    position: relative;
+}
+
+.btn-toggle-inline-palette {
+    background: #f8fafc !important;
+    color: #475569 !important;
+    border: 1px dashed #cbd5e1 !important;
+    border-radius: 8px !important;
+    padding: 6px 14px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    width: 100% !important;
+    text-align: center !important;
+    transition: all 0.15s ease !important;
+}
+
+.btn-toggle-inline-palette:hover {
+    background: #e0e7ff !important;
+    color: #3730a3 !important;
+    border-color: #818cf8 !important;
+}
+
+.inline-palette-popup {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 6px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.inline-palette-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.inline-palette-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+}
+
+.btn-inline-add {
+    background: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 6px !important;
+    padding: 6px 8px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    color: #1e293b !important;
+    cursor: pointer !important;
+    text-align: left !important;
+    transition: all 0.15s ease !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}
+
+.btn-inline-add:hover {
+    background: #4f46e5 !important;
+    color: #ffffff !important;
+    border-color: #4f46e5 !important;
+}
+
+/* Save Button High-Contrast Styling */
+#btn-save-form {
+    background: #4f46e5 !important;
+    border-color: #4338ca !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    font-size: 14px !important;
+    height: 42px !important;
+    line-height: 40px !important;
+    box-shadow: 0 2px 6px rgba(79, 70, 229, 0.3) !important;
+    transition: all 0.2s ease !important;
+}
+
+#btn-save-form:hover {
+    background: #4338ca !important;
+    border-color: #3730a3 !important;
+    color: #ffffff !important;
+}
+
+#btn-save-form:disabled {
+    background: #6366f1 !important;
+    border-color: #4f46e5 !important;
+    color: #ffffff !important;
+    opacity: 0.9 !important;
+    cursor: wait !important;
+}
+
+/* Admin Modal Styling for Live Preview & Import */
+.sf-admin-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sf-modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.6);
+    backdrop-filter: blur(4px);
+}
+
+.sf-modal-content {
+    position: relative;
+    z-index: 2;
+    background: #ffffff;
+    border-radius: 14px;
+    width: 90%;
+    max-height: 85vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.sf-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.sf-modal-header h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.sf-modal-close {
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    color: #64748b;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0 4px;
+}
+
+.sf-modal-close:hover {
+    color: #0f172a;
+}
+
+/* Button Loading Spinner */
+@keyframes sf-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.sf-btn-spinner {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-top-color: #ffffff;
+    border-radius: 50%;
+    animation: sf-spin 0.6s linear infinite;
+    margin-right: 6px;
+    vertical-align: middle;
+}

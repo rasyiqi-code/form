@@ -1,0 +1,52 @@
+# ============================================================
+# Smart Forms – WordPress Plugin
+# .gitignore
+# ============================================================
+
+# Generated runtime lock file (regenerated automatically on first admin load)
+# Uncomment the line below if you do NOT want to track it:
+# .sf_runtime
+
+# WordPress core (jika plugin di-develop dalam full WP install)
+/wp-admin/
+/wp-includes/
+/wp-content/uploads/
+wp-config.php
+wp-config-sample.php
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node / NPM (jika ada tooling frontend)
+node_modules/
+npm-debug.log*
+yarn.lock
+package-lock.json
+
+# Build artifacts
+/dist/
+/build/
+*.zip
+*.tar.gz
+
+# Logs
+*.log
+
+# Composer
+/vendor/
+composer.lock
+
+# PHPUnit / testing
+.phpunit.result.cache
+/tests/coverage/
+
+# Secrets (jangan pernah di-commit!)
+.env
+.env.local
+*.pem
+*.key
