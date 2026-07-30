@@ -3,10 +3,10 @@
  * Plugin Name: Smart Forms & Google Sheets Sync
  * Plugin URI: https://crediblemark.com
  * Description: Plugin WordPress Form modern pengganti Google Form & SaaS Form. Menyimpan data jawaban ke Dashboard WP sekaligus sinkronisasi otomatis ke Google Sheets.
- * Version: 1.0.30
+ * Version: 3.0.0
  * Author: Rasyiqi - Crediblemark
  * Author URI: https://crediblemark.com
- * Text Domain: smart-forms
+ * Text Domain: smart-forms-gsync
  * Domain Path: /languages
  */
 
@@ -16,7 +16,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Definisikan Konstanta Utama Plugin
-define('SMART_FORMS_VERSION', '1.0.30');
+define('SMART_FORMS_VERSION', '3.0.0');
 define('SMART_FORMS_FILE', __FILE__);
 define('SMART_FORMS_PATH', plugin_dir_path(__FILE__));
 define('SMART_FORMS_URL', plugin_dir_url(__FILE__));

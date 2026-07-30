@@ -1,6 +1,6 @@
 # Smart Forms & Google Sheets Sync 🚀
 
-![Version](https://img.shields.io/badge/version-1.0.30-amber.svg?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-3.0.0-amber.svg?style=for-the-badge)
 ![WordPress](https://img.shields.io/badge/WordPress-5.8%2B-blue.svg?style=for-the-badge&logo=wordpress)
 ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4.svg?style=for-the-badge&logo=php)
 ![License](https://img.shields.io/badge/License-GPLv2-green.svg?style=for-the-badge)
